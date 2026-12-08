@@ -1,0 +1,23 @@
+name: par_order_pad
+description: "Par-level reorder and supplier order pad for kitchens. Offline, on-device."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.1
+
+# Each dependency does something the app cannot do itself; see the README.
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.5.6
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

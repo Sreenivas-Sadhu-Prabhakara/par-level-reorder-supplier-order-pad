@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; form-action 'self'">
+<title>Par-level reorder and supplier order pad for kitchens · Open MSME</title>
+<meta name="description" content="Free offline Android and iOS app for cafes, restaurants, cloud kitchens and caterers: set par levels, count the shelves, and get tonight's purchase list grouped by supplier, sent on WhatsApp or SMS and logged to build price history.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Par-level reorder and supplier order pad for kitchens">
+<meta property="og:description" content="Count the shelves, get tonight's order per supplier, send it on WhatsApp or SMS, and keep a record of what you ordered and what it cost.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/accent.css">
+<script src="assets/theme-init.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <span class="dot"></span>
+      <b>Open MSME</b>
+      <span class="tag">par-level order pad</span>
+    </a>
+    <span class="sp"></span>
+    <a class="home" href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a>
+    <button class="themer" data-themer type="button">Theme</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Food &amp; kitchens · India + Philippines</div>
+      <h1>Par-level reorder and supplier order pad for kitchens</h1>
+      <p class="lede">End of service, the walk-in half empty, five vendors to message before they sleep. Count the shelves once, and the app works out tonight&rsquo;s order for each supplier, opens WhatsApp or SMS with the message written, and keeps a record of what you asked for and what it cost.</p>
+      <div class="who">
+        <span class="pill">Cafes, restaurants, cloud kitchens and caterers</span>
+        <span class="pill reg">On-device only</span>
+        <span class="pill reg">No account</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="card">
+      <div class="prose">
+        <h2>What it does</h2>
+        <p>Kitchens run out mid-service or over-buy because ordering is a nightly scramble from memory, across several vendors, in several chat threads, with no record of what was ordered or at what price. This app replaces the scramble with one routine.</p>
+        <p>You set a <strong>par level</strong> for each item once: how much you want on the shelf after a delivery. Each night you count what is left. The app subtracts what is on the shelf <em>and what is already on order</em> from par, rounds up to the supplier&rsquo;s pack size, and groups the result by supplier. Each supplier&rsquo;s order goes out with one tap, as a numbered list in WhatsApp or SMS, from your own phone. The moment you send it, it is logged; when the goods arrive you enter the price on the bill, and that builds a price history per item.</p>
+
+        <h2>Who it&rsquo;s for</h2>
+        <p>Cafes, restaurants, cloud kitchens and caterers in India and the Philippines who buy from a handful of local vendors &mdash; the vegetable man, the dairy, the meat shop, the dry-goods wholesaler &mdash; and order by message every night or every morning.</p>
+
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li><strong>Set up once.</strong> Add your suppliers with their mobile numbers and whether they take orders on WhatsApp or SMS. Add each item with its unit, supplier, par level, and optionally a pack size (a 5 kg sack, a tray of 30) and a reorder trigger.</li>
+          <li><strong>Count.</strong> At close, type what is on the shelf for each item. Anything you skip is listed as <em>not counted</em> and left off &mdash; never guessed.</li>
+          <li><strong>Order.</strong> The Order tab shows one card per supplier with the quantities and an estimate at last prices. Change any line with a tap, or add an extra item.</li>
+          <li><strong>Send.</strong> One tap logs the order and opens WhatsApp (or the SMS app) with the message filled in. You press send. If the app cannot be opened, the message is copied instead.</li>
+          <li><strong>Receive.</strong> When the delivery comes, open the order, correct what actually arrived, type the price per unit from the bill, and mark it received. The item&rsquo;s last price and the shelf count update.</li>
+          <li><strong>Look back.</strong> The Prices view shows, per item, the last price, the change on the previous delivery, the lowest and highest, and an average weighted by quantity.</li>
+        </ol>
+
+        <h2>Worked example</h2>
+        <p>Tonight&rsquo;s count at a small udupi restaurant. Quantities are held exactly, to the gram and the millilitre.</p>
+      </div>
+
+      <table class="breakdown">
+        <thead>
+          <tr><th>Item</th><th>Rule</th><th class="num">On hand</th><th class="num">Order</th><th class="num">Est.</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Onion</td><td>par 20 kg, 5 kg sacks</td><td class="num">7 kg</td><td class="num">15 kg</td><td class="num">₹480</td></tr>
+          <tr><td>Tomato</td><td>par 8 kg</td><td class="num">8 kg</td><td class="num">&mdash;</td><td class="num"></td></tr>
+          <tr><td>Milk</td><td>par 30 L, reorder at 12 L</td><td class="num">10 L</td><td class="num">20 L</td><td class="num">₹1,120</td></tr>
+          <tr><td>Paneer</td><td>par 3 kg</td><td class="num">0.75 kg</td><td class="num">2.25 kg</td><td class="num">no price</td></tr>
+          <tr class="total"><td colspan="4">Estimate at last prices (paneer not priced yet)</td><td class="num">₹1,600</td></tr>
+        </tbody>
+      </table>
+
+      <div class="prose">
+        <p>Onions are 13 kg short; whole sacks only, so three sacks. Tomatoes are at par. Milk has fallen below its 12 L trigger, so it goes back up to 30 L. The vegetable vendor gets one message and the dairy another:</p>
+<pre><code>Order #12 from Udupi Corner
+8 Dec 2026
+
+Hello Ravi Vegetables,
+Please send:
+1. Onion — 15 kg
+
+Please confirm the price and delivery time. Thank you.</code></pre>
+        <p>The message carries no prices: the supplier quotes, and you record what was charged. Once sent, those 15 kg count as <em>on order</em>, so a recount before the delivery does not order them again.</p>
+        <p>Over a week the dairy delivers 10 L at ₹56, 30 L from another dairy at ₹54, then 10 L at ₹60. The Prices view shows last ₹60/L, <strong>+11.11%</strong> on the delivery before, lowest ₹54, highest ₹60, and an average of <strong>₹55.60/L</strong> weighted by quantity &mdash; (10&times;56 + 30&times;54 + 10&times;60) &divide; 50.</p>
+
+        <h2>Build &amp; run</h2>
+        <p>Flutter 3.44 or newer. Connect a phone, or start an emulator, and run:</p>
+<pre><code>git clone https://github.com/sreenivas-sadhu-prabhakara/par-level-reorder-supplier-order-pad.git
+cd par-level-reorder-supplier-order-pad
+
+flutter pub get
+flutter run                 # on a connected phone or emulator
+
+flutter test                # reorder, price and message rules + an end-to-end widget test
+flutter analyze
+
+flutter build apk --release # Android
+flutter build ios --release # iOS, on a Mac with Xcode</code></pre>
+
+        <h2>What it stores</h2>
+        <p>One JSON document on the phone: suppliers, items, the latest count, and the order log. No account, no server, no sync, no analytics, and the app makes no network calls of its own. Sending an order opens your own WhatsApp or SMS app; you press send. Settings can copy the whole order log as CSV for a spreadsheet or a backup.</p>
+      </div>
+
+      <h2>Features</h2>
+      <div class="featgrid">
+        <div class="feat"><h3>Par levels and triggers</h3><p>Top up whenever below par, or only once stock falls to a reorder point you set.</p></div>
+        <div class="feat"><h3>Pack rounding</h3><p>Orders round up to whole sacks, trays or cases, so the message asks for what the vendor actually sells.</p></div>
+        <div class="feat"><h3>On-order aware</h3><p>What you sent but has not arrived counts toward par, so nothing is ordered twice.</p></div>
+        <div class="feat"><h3>Grouped by supplier</h3><p>One card, one message per vendor. Items with no supplier are shown, never silently dropped.</p></div>
+        <div class="feat"><h3>WhatsApp or SMS</h3><p>Opens your own app with the order written and the number filled in. Indian and Philippine mobile numbers are read as people write them.</p></div>
+        <div class="feat"><h3>Price history</h3><p>Built only from prices on the bill at delivery: last, change, range and a quantity-weighted average per item.</p></div>
+        <div class="feat"><h3>Exact arithmetic</h3><p>Money in paise or centavos and quantities in thousandths of a unit, as integers. No rounding drift.</p></div>
+        <div class="feat"><h3>Works offline</h3><p>Nothing to sign up for, nothing to load. Your vendor list and prices stay on your phone.</p></div>
+      </div>
+
+      <div class="note">
+        <p><strong>What this app does not do.</strong> It does <strong>not send messages itself</strong>: it opens WhatsApp or the SMS app with the text ready, and you press send. Whether the message is delivered is up to that app. On some iPhones the SMS app may open without the text filled in; the order is always logged first, and &ldquo;Log &amp; copy&rdquo; puts the text on the clipboard.</p>
+        <p>It does <strong>not take payments</strong>. Paying suppliers by UPI, GCash or Maya stays in those apps. It does not forecast demand from sales, track usage between counts, or handle recipes, wastage, GST/VAT invoices or supplier bills &mdash; par levels are yours to set and adjust.</p>
+        <p>There is <strong>no cloud sync and no automatic backup</strong>. The book lives on one phone; if it is lost or reset, the data goes with it. Copy the CSV now and then.</p>
+        <p>Prices are only as good as what you type from the bill. Estimates use each item&rsquo;s last price and are labelled as estimates.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Open MSME · open-source tool for MSMEs in India &amp; the Philippines · MIT</span>
+    <span><a href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a></span>
+  </div>
+</footer>
+
+<script src="assets/ui.js"></script>
+</body>
+</html>
